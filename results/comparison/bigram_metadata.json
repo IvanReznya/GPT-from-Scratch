@@ -1,0 +1,24 @@
+{
+  "bigram": {
+    "alpha": 0.1,
+    "validation_scores": {
+      "0.001": 5.301555669387293,
+      "0.01": 4.712671042038312,
+      "0.1": 4.648020773954116,
+      "1.0": 5.393107020389211
+    },
+    "checkpoint": "checkpoints/bigram/best_model.pt",
+    "sha256": "5752ebee23eb6fc5281fa415b1cb60c834de9474502b2aaabdc9bbdace117d96",
+    "train_sha256": "d52f5f63fa6e418e8c7a52bf9cd16d00f43cf6db0510c33091beb5ef1b09c6e4"
+  },
+  "created_at_utc": "2026-12-07T08:22:53.745629+00:00",
+  "tokenizer_sha256": "555a22b96a9ae8076407c5ce89e7ba05be2393e1257dc53f0ca5cbcac32f5e3b",
+  "torch_version": "2.15.0",
+  "protocol": "each target once; positions >= 2; GPT context <= block_size",
+  "test_sha256": {
+    "data/test/01_sosna.txt": "6c7279b6420f923ea14bc14f4a0d7c190928f8e16fa3ef5001e4c9caec61a601",
+    "data/test/02_plitka.txt": "cdbb1cbc9f594316ccc08142d5085cf8ac9e9ac7eef7964bd062ae5c252a8580",
+    "data/test/03_semena.txt": "2e15080b18ee9715905227ae91b050c1ccb2d298db4e6fd60474dca7556b6613",
+    "data/test/04_lampy.txt": "d9f05b56a1fec91bd15f10958a4aa80bf5971805bd84f3dbe16e9888098bccea"
+  }
+}
